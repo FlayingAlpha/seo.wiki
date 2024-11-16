@@ -2,8 +2,9 @@ Welcome to the seo wiki!
 
 # Competitor Back links analysis
 
-Moz Link Explorer: This free version offers a limited number of queries per month, but it can show you the total number of backlinks, linking domains, and some basic metrics like Domain Authority (DA) for each link.													
-The HOTH Backlink Checker: This free tool offers a simple way to see the top backlinks pointing to a specific domain.													
+**Moz Link Explorer:** This free version offers a limited number of queries per month, but it can show you the total number of backlinks, linking domains, and some basic metrics like Domain Authority (DA) for each link.
+													
+**The HOTH Backlink Checker:** This free tool offers a simple way to see the top backlinks pointing to a specific domain.													
 Neil Patel Backlink Checker: Similar to Moz, this free option provides basic information about the number of backlinks and linking domains.													
 													
 Things to Consider When Analyzing Backlinks:													

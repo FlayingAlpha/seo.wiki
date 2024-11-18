@@ -39,5 +39,9 @@ short, general keywords
 ##### Long-Tail Keywords
 longer, more specific keywords
 
+#### Understanding Keyword Difficulty:
+
+A higher keyword difficulty score doesn't necessarily mean it's impossible to rank. Factors like your website's authority, content quality, and backlink profile can significantly impact your ranking potential.
+
    
 

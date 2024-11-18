@@ -28,3 +28,16 @@ By using these tools and keeping the above points in mind, you can get a good un
 
 Tools Used To Analyse the Competitors Backlinks
 1. 
+
+# Keywords Research
+There are a number of different keyword research tools available, such as Google Keyword Planner, SEMrush, and Ahrefs. These tools can help you to find relevant keywords, estimate their search volume, and assess their difficulty.
+
+### Variety of Keywords
+
+##### Head Keywords
+short, general keywords
+##### Long-Tail Keywords
+longer, more specific keywords
+
+   
+
